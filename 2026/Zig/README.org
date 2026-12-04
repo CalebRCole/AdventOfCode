@@ -1,0 +1,1 @@
+You can run each day solution via "zig run {day}.zig -- {input dir path}/{day}.txt" as to avoid building an executable.
